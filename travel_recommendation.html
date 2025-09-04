@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Recommendation</title>
+    <link rel="stylesheet" href="./travel_recommendation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar">
+        <h1>
+            <img src="https://cdn.iconscout.com/icon/free/png-256/free-plane-icon-svg-png-download-1987480.png" alt="logo" srcset="https://cdn.iconscout.com/icon/free/png-256/free-plane-icon-svg-png-download-1987480.png">
+            <a href="./travel_recommendation.html">Travel Bloom</a>
+        </h1>
+        <ul class="navbar__list">
+            <li><a href="./travel_recommendation.html" id="home">Home</a></li>
+            <li><a href="./about_us.html" id="about">About us</a></li>
+            <li><a href="./contact_us.html" id="contact">Contact us</a></li>
+        </ul>
+        <div class="navbar__search">
+            <input type="text" id="conditionInput" placeholder="Enter a destination">  
+            <button id='btnSearch'>Search</button>
+            <button id='clearSearch'>Clear</button>
+        </div>
+    </nav>
+    <main>
+        <section class="home">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="home-text">
+                <h1>EXPLORE<br>DREAM<br>DESTINATION</h1>
+                <p>It encourages exploration of unfamiliar territories, embracing diverse cultures and landscapes, while pursuing the desired destination that captivates the heart and ignites a sense of wonder.</p>
+                <button>BOOK NOW</button>
+            </div>
+            <div id="resultDiv"></div>
+        </section>
+    </main>
+    <script src="./travel_recommendation.js"></script>
+</body>
+</html>

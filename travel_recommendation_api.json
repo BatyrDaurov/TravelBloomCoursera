@@ -1,0 +1,80 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "https://hotel.report/assets/pages/21853/article_image/2021-08-06-opernyj-teatr(2).png",
+          "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "https://www.agoda.com/wp-content/uploads/2024/04/Yarra-River-Melbourne-Australia.jpg",
+          "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "https://i.ytimg.com/vi/IocNTlbUkSY/maxresdefault.jpg",
+          "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "https://avatars.mds.yandex.net/i?id=a794365a410ba4d89ca27d6526236ed1_l-5384017-images-thumbs&n=13",
+          "description": "Known for its historic temples, gardens, and traditional tea houses."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "https://avatars.mds.yandex.net/i?id=24cef86f8d150bc379214813aa146ff3_l-5280171-images-thumbs&n=13",
+          "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/CENU%2C_São_Paulo%2C_Brasil.jpg/2560px-CENU%2C_São_Paulo%2C_Brasil.jpg",
+          "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://i.ytimg.com/vi/JoUiN5av7G8/maxresdefault.jpg",
+      "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal, India",
+      "imageUrl": "https://avatars.mds.yandex.net/i?id=2d03942b1b6fa5d21abf57bdae888a44_l-5284124-images-thumbs&n=13",
+      "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "https://i2-prod.mirror.co.uk/article27913184.ece/ALTERNATES/s1200e/0_Bora-Bora-Tahiti-Mt-Otemanu.jpg",
+      "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6677bf5bc4463870655bcddc_6677bfc456480e1908e79005/scale_1200",
+      "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
+    }
+  ]
+}

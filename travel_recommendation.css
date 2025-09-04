@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+*,*::before,*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #419aa0;
+}
+
+body {
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.navbar {
+    height: 90px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0,0,0,0.9);
+}
+.navbar img {
+    width: 60px;
+    height: 60px;
+}
+.navbar__list {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 15px;
+}
+.navbar a{
+    color: #fff;
+    text-decoration: none;
+}
+.navbar h1 {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    font-style: italic;
+}
+.navbar__list a {
+    font-size: 18px;
+    font-weight: 500;
+}
+.navbar__search {
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #fff;
+}
+.navbar__search input  {
+    border: none;
+    cursor: pointer;
+    background: transparent;
+}
+.navbar__search input::placeholder {
+    color: var(--primary-color);
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 16px;
+}
+.navbar__search button{
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.home {
+    background: url('https://avatars.mds.yandex.net/i?id=a0b0146d08807d1baf008edd8583968c_l-4575945-images-thumbs&n=13') no-repeat center center/cover;
+    height: calc(100vh - 90px);
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 50px;
+    align-items: center;
+    padding-left: 150px;
+}
+
+.home h1 {
+    font-size: 6rem;
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 1.2rem;
+    max-width: 500px;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+#resultDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 700px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+.card {
+    width: 400px;
+    background-color: #fff;
+    padding: 2em;
+    color: #000;
+}
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 1em;
+}
+.card button {
+    width: 100px;
+    padding: 1em 0.4em;
+    background-color: var(--primary-color);
+}
+
+.home button {
+    max-width: 200px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+    left: 50px;
+}
+
+.social-icons a {
+    margin-right: 15px;
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+.about {
+    padding-top: 50px;
+    flex-direction: column;
+}
+
+.about-text {
+    padding: 2em;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.about-page {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.about-info {
+    display: flex;
+    gap: 18px;
+}
+
+.employees {
+    display: flex;
+    gap: 10px;
+}
+
+.employee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    color: #fff;
+    width: 300px;
+    height: 200px;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.role {
+    padding: 1em;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 18px;
+    background-color: var(--primary-color);
+}
+
+.form {
+    color: #fff;
+    background-color: rgba(0,0,0,0.9);
+    padding: 1em;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+.form-input {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.form-input input, .form-input textarea {
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #808080;
+    background-color: transparent;
+    font-size: 18px;
+}
+.form-input button {
+    max-width: 100%;
+}
+.form-input input::placeholder {
+    color: #a8a8a8;
+    font-size: 16px;
+}
